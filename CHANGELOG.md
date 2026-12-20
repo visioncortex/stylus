@@ -1,6 +1,6 @@
 # Stylus changelog
 
-## 1.0.0 — Initial release (unreleased)
+## 1.0.0 — Initial release (2026-12-20)
 
 Stylus brings vector drawing, page layout, and an agent conversation into one desktop editor. You can ask for six colour studies, place them side by side, and take the strongest one into a finished poster in the same project.
 
