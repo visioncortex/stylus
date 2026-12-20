@@ -2,22 +2,28 @@
 
 ## 0.1.0 — Initial release (unreleased)
 
-Stylus is an agentic vector graphics editor. You can draw a logo by hand, ask an agent to explore variations beside it, and keep editing the one you like on the same canvas.
+Stylus brings vector drawing, page layout, and an agent conversation into one desktop editor. You can ask for six colour studies, place them side by side, and take the strongest one into a finished poster in the same project.
 
-### Work with an agent on the canvas
+### Agents and project history
 
-- Start a project thread with Codex or Claude. Select an object or mark a region to show the agent exactly where to work. It can inspect the artwork, place alternatives on separate artboards, and point out changes on the canvas.
-- Open a thread on an individual asset to refine it in context. Edit a reusable logo once and every placement updates. Project history shows which edits came from you and which came from an agent.
+- Work with Codex or Claude in a project thread, or open a thread on an individual asset. Share a selection or mark a canvas region so the agent can inspect the exact artwork you mean.
+- Give a thread read-only access to another project for reference. An agent working on a new poster can consult an existing brand identity for its logo, colours, and typography.
+- See who made each edit in History. Save a named checkpoint, revisit an earlier state, or branch from it to try another direction.
 
-### Draw and lay out artwork
+### Drawing, type, and layout
 
-- Sketch a curve with Pencil, then refine its anchors with Direct Select. Combine shapes with live boolean operations, vary stroke width along a path, or shape a mesh gradient by dragging its nodes.
-- Set lettering on a curve or flow body text inside a shape. Share colours and text styles through a project theme to keep a poster, a menu, and a set of slides consistent.
-- Work on an infinite canvas or arrange pages as artboards. Import SVG, XSVG, PDF, AI, and EPS artwork. Export selected artboards as individual SVGs or PNGs, a multipage PDF, or one editable XSVG.
+- Draw Bézier curves with Pen, sketch freehand with Pencil, and adjust anchors, handles, and stroke widths with Direct Select. Boolean operations and offsets stay editable as their source shapes change.
+- Edit linear, radial, and mesh gradients directly on the canvas. Set text on a path, flow paragraphs inside shapes, and reuse theme colours and type styles across artboards.
+- Explore on an infinite canvas or arrange artboards for a presentation or print layout. Place a reusable vector asset on several artboards and edit it once to update every instance.
 
-### Work from a sketch or image
+### Raster and vector assets
 
-- Use VTracer to turn a raster sketch into editable vectors. Compare the trace with the original in a split view and adjust the settings before saving.
-- Paint directly on a raster asset or use Generative Fill with a locally installed model from **Settings → Generative Models**. Restore an earlier image version independently of the rest of the project, or save a named checkpoint to revisit the whole design.
+- Use VTracer to turn a sketch into vector artwork or trace it as line art. Reopen the trace, adjust its settings, and compare the result against the original before saving.
+- Paint on raster assets, remove a solid background, or fill a selected region using a local generative model. Restore an earlier asset version while keeping the rest of the project in place.
 
-Open **Help → Open Stylus Tour** for a hands-on introduction.
+### Files and export
+
+- Import SVG, XSVG, PDF, AI, and EPS artwork. Stylus saves edits to a self-contained project in your workspace.
+- Export chosen artboards as individual SVGs or PNGs, a multipage PDF, or an editable XSVG snapshot.
+
+For a guided introduction, open **Help → Open Stylus Tour**.
