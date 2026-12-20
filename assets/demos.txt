@@ -1,0 +1,13 @@
+branched history.mov > 00:17~00:22
+bullets and table.mov > 00:03~00:28
+connectors.mov > 00:03~00:05
+extract subject.mov > 00:03~00:08 + 01:02~01:06
+gradients.mov > 00:03~00:16
+graph and chart.mov > 00:03~00:20
+live geometry.mov > 00:04~00:18
+nested graphic and live effect.mov > 00:05~00:30
+redraw with agent.mov > 00:04~00:12 + 01:08~01:14 + 01:21~01:22
+shape effects.mov > 00:03~00:11 + 00:28~00:42
+typography.mov > 00:01~00:52
+variable width stroke.mov > 00:03~00:15
+vectorize with vtracer.mov > 00:02~00:18

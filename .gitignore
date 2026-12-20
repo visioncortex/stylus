@@ -1,0 +1,5 @@
+.DS_Store
+# source screen recordings; the demos are cut from these
+*.mov
+# videos: the README uses the webp demos, and the full demo is a GitHub attachment
+*.mp4
