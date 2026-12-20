@@ -1,30 +1,18 @@
 {
-  "version": "1.0.0-build.414",
-  "notes": "Stylus 1.0.0 · Build 414 (d72f01e0)",
+  "version": "1.0.1",
+  "notes": "Stylus 1.0.1 · Build 417 (402b55af)",
   "platforms": {
-    "macos-universal": {
-      "url": "https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTWFXTjN6djBPQ2tJQlNyOW5YNC8xQ3JwWjRFMGNod0l6Q09HMUg1bWZORkpOSHJUeEt4MTBGR1I2bWNpYXlNYnlKODhFWXpqUWEyM2Uyb0dRMzRTZkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODA1NTAxCWZpbGU6U3R5bHVzLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMC1idWlsZC40MTQKV3FPVmQxcC9HZ3hmTEJoMFhlUCtFT2hWNUQrNGhUL2NUT0s0VzlzbkN2TXJQczMwTTNabDE3cXV1L1dLc0I0UUJlRVUwT2hHc1pKTEZkSEN3dmhUQXc9PQo="
-    },
-    "linux-x86_64-deb": {
-      "url": "https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_amd64.deb",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTVg0U1ZGa0tzVjVHVkkxb0ZDalgvQ2xyTmZaS1ZhWHExT1owZTdsUVEzQkVYNEJxcUdzSzBBNE5tcUY5ZmwyU25oZTFBd0hocG1Wa3lFNmhCMFRVeUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODA2NDY3CWZpbGU6U3R5bHVzXzEuMC4wX2FtZDY0LmRlYgpDV3lKNnVEM0x6aDdBSWtNM3pNSlB4WjhvWHc2OXpTcFNoMjJyclAzNngrSzZSMFh2ZUVnY0h3cmVHRWVnREhqWFdVdkFkMzJCTXNQTkphbXRXQ1ZBdz09Cg=="
-    },
-    "linux-x86_64-rpm": {
-      "url": "https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_x86_64.rpm",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTVhhc3RsMDhDamZ4Qk5EUzdEOTRrZnhyZ01FeWg2VlRDRGNNdFhrNldmOXR3aDI2SEtORE1yMWpCREhmTStib2pqNVduODhRUzl3Wk8yYWJBS3ZLM1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODA2NDY5CWZpbGU6U3R5bHVzXzEuMC4wX3g4Nl82NC5ycG0KYm9kVzhReUVXU01UMjJlbDJyVWdNNzhFNjl1Mmd4R2lFOWpIMlVhaE5vWldmMnpkeFNZZndaVFVxUTUzdzZIVnpCRnloVDg5WVZwZTMvWUZ5Tm1GREE9PQo="
-    },
     "windows-x86_64": {
       "url": "https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTVFHcWl4cGRCRndUdDAwWExLUU9MZ0ZHTGNZLzZQZ1lldTJSc25YZTJsSG9wcFIxYkhhdUpwQk5abE1xYVF4VUdBMTF0TFYxQUJnQ25pSWxkMW1jMHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODA2NTA3CWZpbGU6U3R5bHVzXzEuMC4wX3g2NC1zZXR1cC5leGUKYXFXQ3pIbC83ckR6K29UU0dqeWdYQXZ2U3dUVnJmZk9HbGo5aWxwd3FiYmxrVHlnNjI4RzNiMXNzVkNiZWxWclJzbWl4ejhHWC9mTVlXRVZFMVZ0Q0E9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTWU4cEthUklmWmdLdldyZk1BTVZTVDY2QlZjQnM4YktHNnRJd3hkMWpuRDhWbVM0dXc3V2N0bzBsM3E5RnY5ZEtEMlpGWXVFbm1CeFFmMTducnFwMXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODA4NDk5CWZpbGU6U3R5bHVzXzEuMC4wX3g2NC1zZXR1cC5leGUKb1VtQ090QWIwZjNtY2l6VUtYY21vTUFFdUk3b01SdlhyTjRNREtyM2JkUS9ySUNNZ3YzSXRWOGdrTWRBT3pCdE1PU0FVSjZ6YU1NaVAwQklFZ0VyQkE9PQo="
     }
   },
   "commits": {
-    "stylus": "d72f01e0721e834cff3886a1b499fcfe1d58bfad",
+    "stylus": "402b55af07e1a82bad95bb13c2e4cfcc9f7babfb",
     "xsvg": "f373d531838d144c4ece22aeaf5e6f97c2160954",
     "xsvg-kit": "c9dba0ab034e42793c98510c922fc9a932c5d04e",
     "vtracer-app": "e50d297062ab78f1a9a1e0efc698677db10b5ba5",
     "vtracer-licensing": "f8471f5e5f4c21723421a5e3b6ece8e0f7b947ba"
   },
-  "pub_date": "2026-12-20T22:41:47.601Z"
+  "pub_date": "2026-12-20T23:14:59.715Z"
 }
