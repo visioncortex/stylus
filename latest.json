@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0-build.414",
+  "notes": "Stylus 1.0.0 · Build 414 (d72f01e0)",
+  "platforms": {
+    "macos-universal": {
+      "url": "https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTWFXTjN6djBPQ2tJQlNyOW5YNC8xQ3JwWjRFMGNod0l6Q09HMUg1bWZORkpOSHJUeEt4MTBGR1I2bWNpYXlNYnlKODhFWXpqUWEyM2Uyb0dRMzRTZkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODA1NTAxCWZpbGU6U3R5bHVzLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMC1idWlsZC40MTQKV3FPVmQxcC9HZ3hmTEJoMFhlUCtFT2hWNUQrNGhUL2NUT0s0VzlzbkN2TXJQczMwTTNabDE3cXV1L1dLc0I0UUJlRVUwT2hHc1pKTEZkSEN3dmhUQXc9PQo="
+    }
+  },
+  "commits": {
+    "stylus": "d72f01e0721e834cff3886a1b499fcfe1d58bfad",
+    "xsvg": "f373d531838d144c4ece22aeaf5e6f97c2160954",
+    "xsvg-kit": "c9dba0ab034e42793c98510c922fc9a932c5d04e",
+    "vtracer-app": "e50d297062ab78f1a9a1e0efc698677db10b5ba5",
+    "vtracer-licensing": "f8471f5e5f4c21723421a5e3b6ece8e0f7b947ba"
+  },
+  "pub_date": "2026-12-20T22:40:38.799Z"
+}
