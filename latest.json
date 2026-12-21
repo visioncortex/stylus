@@ -1,18 +1,18 @@
 {
-  "version": "1.0.1",
-  "notes": "Stylus 1.0.1 · Build 417 (402b55af)",
+  "version": "1.0.2",
+  "notes": "Stylus 1.0.2 · Build 420 (81959a0d)",
   "platforms": {
     "windows-x86_64": {
       "url": "https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTWU4cEthUklmWmdLdldyZk1BTVZTVDY2QlZjQnM4YktHNnRJd3hkMWpuRDhWbVM0dXc3V2N0bzBsM3E5RnY5ZEtEMlpGWXVFbm1CeFFmMTducnFwMXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODA4NDk5CWZpbGU6U3R5bHVzXzEuMC4wX3g2NC1zZXR1cC5leGUKb1VtQ090QWIwZjNtY2l6VUtYY21vTUFFdUk3b01SdlhyTjRNREtyM2JkUS9ySUNNZ3YzSXRWOGdrTWRBT3pCdE1PU0FVSjZ6YU1NaVAwQklFZ0VyQkE9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTWI3bm1iZzNXNjA2dStMTmJQVUt3YWdpeWw1aTUydDFmSGJaUHpLV3NFU2prUWc2S1Zzb011RksrM1EwbVd0UHNtWWM5VWhtSm0vVTA2OC96S21CM3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODEyNjQxCWZpbGU6U3R5bHVzXzEuMC4wX3g2NC1zZXR1cC5leGUKVGFFK2hnaE83TUNSSEpZWUx6VVdySURRa0pFdExtQ204bFllN0d5RzhZOUduTG84SFhXUjdiRWZpTC80eXNURXlqRUhmaGpIY0xvSGhJL3ZjUkhuRFE9PQo="
     }
   },
   "commits": {
-    "stylus": "402b55af07e1a82bad95bb13c2e4cfcc9f7babfb",
+    "stylus": "81959a0dd73aa3db4a385f378aa54fc8275a1a89",
     "xsvg": "f373d531838d144c4ece22aeaf5e6f97c2160954",
     "xsvg-kit": "c9dba0ab034e42793c98510c922fc9a932c5d04e",
     "vtracer-app": "e50d297062ab78f1a9a1e0efc698677db10b5ba5",
     "vtracer-licensing": "f8471f5e5f4c21723421a5e3b6ece8e0f7b947ba"
   },
-  "pub_date": "2026-12-20T23:14:59.715Z"
+  "pub_date": "2026-12-21T00:24:01.602Z"
 }
