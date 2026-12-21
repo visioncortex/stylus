@@ -108,7 +108,7 @@ Raster images are first-class assets. You can trace them, cut them out, paint on
     <td width="50%"><img src="assets/demos/vectorize-with-vtracer.webp" width="400" alt="A raster cat illustration being vectorized with VTracer"></td>
     <td width="50%" valign="middle">
       <h3>Vectorize with <a href="https://github.com/visioncortex/vtracer">VTracer</a></h3>
-      <p>Turn any raster into curves or line art, and compare the trace with the original as you tune its settings.</p>
+      <p>Turn any raster image into editable vector paths, then select and move any part of the artwork.</p>
     </td>
   </tr>
   <tr>
@@ -165,17 +165,16 @@ The precision tools you'd expect from a professional illustration app, and they 
   </tr>
   <tr>
     <td width="50%" valign="middle">
-      <h3>Nested graphics and live effects</h3>
-      <p>Place one illustration many times and give each placement its own crop, adjustments or colour treatment.</p>
+      <h3>Linked graphics and live effects</h3>
+      <p>Place one vector asset many times and edit it once to update every instance, while each placement keeps its own live effects.</p>
     </td>
-    <td width="50%"><img src="assets/demos/nested-graphic-and-live-effect.webp" width="400" alt="One landscape illustration shown twice with different colour effects"></td>
+    <td width="50%"><img src="assets/demos/linked-graphic-and-live-effect.webp" width="400" alt="Moving the sun in a landscape asset updates both placements, then one placement gets its colour back through a live effect"></td>
   </tr>
 </table>
 
 **Also included**
 
 - **Pen and Pencil.** Draw precise Bézier curves or sketch freehand, then refine anchors and handles with Direct Select.
-- **Reusable assets.** Edit a logo once and every artboard that uses it updates.
 - **Infinite canvas and artboards.** Explore freely, then arrange artboards for a presentation or a print layout.
 - **Effects panel.** Brightness, contrast, blur, drop shadows and clipping masks are all in one place, and you can change them at any time.
 
