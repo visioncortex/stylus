@@ -1,18 +1,19 @@
 {
-  "version": "1.0.3",
-  "notes": "Stylus 1.0.3 · Build 425 (cf9d4479)",
+  "version": "1.0.4",
+  "notes": "Stylus 1.0.4 · Build 429 (8e78e3aa)",
   "platforms": {
-    "windows-x86_64": {
-      "url": "https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTVQ2YW5SSzhjMUlROWQyek5qNXBNeG8wZDZWVFpscU9aRzlaQ3FLRmxyMVJUWGgyZ1BsYTBua1BjM2F6UkhKTGZaMzNIemRuNk1SemRaNk5VOW1mOHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU0MzQ3CWZpbGU6U3R5bHVzXzEuMC4wX3g2NC1zZXR1cC5leGUKNzY0eHc4Szg0bW9Ga21EQnhzNU8zb0lnL0ZtcVZ6d1pLc3hzeGprdjZnRzFVWFVjZ3dxOEtUUEtzSGJRQ2VGZ0IwUERYT0xxUHA2TnNrSExnRlFLQlE9PQo="
+    "macos-universal": {
+      "url": "https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTWQrKzF2NEZSMW80cWNHQU1VMGpteS8rN1hxbHlYTmlpMGxWamdNZkhZTXV6MDNzLzdQSWNHTjRmaWR2Y2FXOThYZVZWU0VuRHNpVndxVzF2bmtMTVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODYzMDQ3CWZpbGU6U3R5bHVzLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuNApYdGlsK1dnMU5vY0xWMFJndjVkaFhDM2JlUGVvUVhtQkdNdE03VXNJVmoyVHpIZWNPbHVJbTVxYkFaMHNOVVk5VDZSVmdqd2p3eU8zZDgvRVVIUVdEZz09Cg=="
     }
   },
   "commits": {
-    "stylus": "cf9d4479959af71a9abf1ee9d4cc21a4731ae480",
+    "stylus": "8e78e3aa7c4c5e44bee97b8c1e1c015a7a8db007",
     "xsvg": "f373d531838d144c4ece22aeaf5e6f97c2160954",
     "xsvg-kit": "c9dba0ab034e42793c98510c922fc9a932c5d04e",
+    "xsvg-importers": "e17b298ac1a03e8d56884342a13ee42f378d8b98",
     "vtracer-app": "e50d297062ab78f1a9a1e0efc698677db10b5ba5",
     "vtracer-licensing": "f8471f5e5f4c21723421a5e3b6ece8e0f7b947ba"
   },
-  "pub_date": "2026-12-21T11:59:07.423Z"
+  "pub_date": "2026-12-21T14:34:27.704Z"
 }
