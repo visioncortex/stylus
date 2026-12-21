@@ -5,8 +5,10 @@
 <p align="center"><strong>Stylus is the Cursor for graphic design.</strong><br>Sketch it, describe it, or both, on one canvas you share with Codex or Claude.</p>
 
 <p align="center">
-  <a href="https://github.com/visioncortex/stylus/releases"><strong>Download Stylus</strong></a> ·
-  macOS, Windows &amp; Linux ·
+  <strong>Download Stylus</strong> for
+  <a href="https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_universal.dmg">macOS</a> ·
+  <a href="https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_x64-setup.exe">Windows</a> ·
+  Linux (<a href="https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_amd64.deb">.deb</a> / <a href="https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_x86_64.rpm">.rpm</a>) ·
   <a href="CHANGELOG.md">Release notes</a>
 </p>
 
@@ -298,7 +300,7 @@ Stylus saves your work in open formats, and the code that reads, renders and edi
 
 ## Get started
 
-1. **[Download Stylus](https://github.com/visioncortex/stylus/releases)** for macOS, Windows or Linux.
+1. **Download Stylus** for [macOS](https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_universal.dmg), [Windows](https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_x64-setup.exe) or Linux ([.deb](https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_amd64.deb) / [.rpm](https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_x86_64.rpm)).
 2. **Go through Welcome.** On first launch, the Welcome dialog walks you through setup:
    - **VTracer.** Sign in with Google or Microsoft to activate vectorization on your device.
    - **Local models.** Install FLUX.2 Klein to generate artwork on your device. It also powers Generative fill and Extract subject.
