@@ -1,31 +1,19 @@
 {
-  "version": "1.0.6",
-  "notes": "Stylus 1.0.6 · Build 437 (7875d64f)",
+  "version": "1.0.7",
+  "notes": "Stylus 1.0.7 · Build 441 (c7d2bd87)",
   "platforms": {
     "macos-universal": {
       "url": "https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTWNQa3BsQWtZdksyVXRTc1ZJTmJZYjRlRXNQOTllQTQ1V05OVWpiUDdOcTJSR0VKSGRCcGtFa1dvNEZmbGNtN2xtYlk1dXhOT0RVNnlTeGhCbXNNakFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI5MzAyCWZpbGU6U3R5bHVzLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuNgp1TWNqSmMvUldSZDJUYWVOeEJIeWFhc0F1Z0xJL2tiRE4xclhTSjVhTzRQeW1EVXE1NVFxUU94c3FIcjd4Z0dJN3NvR0s3MDFUdlJSWStrM0NTMUdCZz09Cg=="
-    },
-    "linux-x86_64-deb": {
-      "url": "https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_amd64.deb",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTVk1a09kc3QzMXg0YnljRnJiM0FObjlvZHlROEpzSXNCbXJKMm5MdlJ3ZkpQS3luZXVlTW51V0E2OVhJTzRlU3FmNWZwNGZoK3A4T25HWE11Tnc1a1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI5NzIwCWZpbGU6U3R5bHVzXzEuMC4wX2FtZDY0LmRlYgpBK3IxMk5LS1ZVQ0JKSlZZMFlLbnd6cTVVUnRhZTdUeHkxSmZ5MHcreXdxZWJZNVEwNXl6OFc2NmZiZCtlUnBqQ3c5TlBHRDcvcnVEUWgvZFlKNjhEUT09Cg=="
-    },
-    "linux-x86_64-rpm": {
-      "url": "https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_x86_64.rpm",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTWZsQVZFUmFNZmR3S096Y2RncjhacGwxZENSTUw2eDdxSER5aXR0amZUOHZtZEl4aTNKT29Jb2x0WklkcldzTEE1RWhVaTY4eElaUkNrZlR4SXVDVEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI5NzIwCWZpbGU6U3R5bHVzXzEuMC4wX3g4Nl82NC5ycG0KMk9JdXkzRTRlUGExR0tqZGs4bytCenFlcjMzWTR5c1JzLy8rVUQzSlBYblNuU0dUT3EvdU9SczFPVFlNYjMyMmFRdmZSMWd0UVFWTXZ5MHIrWkFoQ1E9PQo="
-    },
-    "windows-x86_64": {
-      "url": "https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTVlrbG1zb0Q3VzFOSEdSbGNKMUtEY1EwNGhwdXZGYlZaMFZmZ3h3cGdUL2NVTXBUTW10S2FKTUNHSUdROU9XcXdnQld1QUNZQzJFK2tmVk9nMW1qUGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI5NzQ4CWZpbGU6U3R5bHVzXzEuMC4wX3g2NC1zZXR1cC5leGUKQnRqbVcvNmJydjkzZjdQVFgzOGFRZHJ3UWhPc2lFZzNDMVhyS21aSEJuTmZrWUk4Ym5OWSszc29GT2ZOenJlTzBEakU0OVVUemFQZzVPUlp3NU0xQ2c9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTVJJclMvWVRDc1ErbUlGMHRqbCtEZ2k4QmJVbnJnNGJLOHVCYU54ck9rK3lFT09JOERmWjliV0xpK2htaVozbmp4Q0xQRFRhSEZCOFdNb3V3VXYyeXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDUyOTA2CWZpbGU6U3R5bHVzLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuNwowcmVaVGRIdUhqMFFWWmw3Z0RETzAvUGdjd2VmSEZER1ZwQWcxRDdDK0R3Mmd5Y3I5ZjJmUDlPOXFpL2hRUmhyWmZZVVVNTU9xbndPNU5FdjdSY2FBZz09Cg=="
     }
   },
   "commits": {
-    "stylus": "7875d64f12000ba582350a6e1f5f8eebe288a82a",
+    "stylus": "c7d2bd870a0483667ee9868575cc8ecba914a9f3",
     "xsvg": "f373d531838d144c4ece22aeaf5e6f97c2160954",
     "xsvg-kit": "c9dba0ab034e42793c98510c922fc9a932c5d04e",
     "xsvg-importers": "24a7956223e82a334152f8e6004b35f252b2f7b5",
     "vtracer-app": "34054fc80fe32369d80b1e0266218d15e83ed355",
     "vtracer-licensing": "f8471f5e5f4c21723421a5e3b6ece8e0f7b947ba"
   },
-  "pub_date": "2026-12-23T12:42:28.999Z"
+  "pub_date": "2026-12-23T20:05:53.555Z"
 }
