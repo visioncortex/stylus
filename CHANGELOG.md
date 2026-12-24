@@ -1,5 +1,12 @@
 # Stylus changelog
 
+## 1.0.9 — Installed fonts and chat previews (2026-12-24)
+
+- Choose **System** in the font picker to search fonts installed on your computer. **Format → Convert to path** works too.
+- Raster and vector artwork attached to a new project brief now appears as named thumbnails in the agent conversation.
+- Codex now prefers GPT Image for logos, photographs and typography, and local FLUX.2 for clipart. You can ask for a specific image generator.
+- **Help → Change Log** fetches the latest notes each time you open it.
+
 ## 1.0.8 — Linux clipboard colour (2026-12-24)
 
 - Photos copied from Firefox on Linux now keep their colour when pasted onto the canvas or imported as a new project.
