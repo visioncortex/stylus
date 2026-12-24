@@ -13,6 +13,10 @@
     "linux-x86_64-rpm": {
       "url": "https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_x86_64.rpm",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTVhIOVl3ZDB6MHJOL0VyYjdKNDB0MWR4alpiNW92WjdlR282MlRheTJwaFVvS2lDNzNiTGRVcVZRa2ZYTlpNRVk4U0xMSHZyMkFERzF0b3Z2QVJldWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTEwOTU4CWZpbGU6U3R5bHVzXzEuMC4wX3g4Nl82NC5ycG0KM0ljdFJwL3JsNi9oRm95LzZKbmxCcW5BRmVpalovT0NFVDZsNHBRclZOVU4zQTk1QUM3MkY3cndYbDY0VmxMT1daT21rZ2xVbDkwYU9xSGJZeEQxQmc9PQo="
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTVV3Ui9qZktHbnVmN1NnSTg0RVh1VVBDTzR3ZVBVM0hwNWFwVUdVUXJCZGtZWGVlbENVdTd5ZFFWaXRzeTRVSTh0MzRXYS8rMmtEcGRFNU1PSWE1emdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTEwOTk2CWZpbGU6U3R5bHVzXzEuMC4wX3g2NC1zZXR1cC5leGUKM0JrUGFWcFNmV3hoT3pJSXBSUW9nRVA2S0hUMW5PbU93bktHbUF5SndDRDJoaTZlck8vcWJSS2QrMGtHTkhGR3RveGNSbXd1UzRWVi9ydXVCYXpGQXc9PQo="
     }
   },
   "commits": {
@@ -23,5 +27,5 @@
     "vtracer-app": "34054fc80fe32369d80b1e0266218d15e83ed355",
     "vtracer-licensing": "f8471f5e5f4c21723421a5e3b6ece8e0f7b947ba"
   },
-  "pub_date": "2026-12-24T11:15:59.136Z"
+  "pub_date": "2026-12-24T11:16:36.997Z"
 }
