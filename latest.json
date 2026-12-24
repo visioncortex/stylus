@@ -5,6 +5,14 @@
     "macos-universal": {
       "url": "https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_universal.app.tar.gz",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTWRlUElRdTh1UVBrdXBtRGF0OHRvdExPSmcrR3lMOWV1eHEyYXJzdEh6ZU5vN3NEM1YzMFVSLzJWK1FiMUUvU0F4MUhGQXpNbitNeFpYT1JhcW9VaFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTA5OTk0CWZpbGU6U3R5bHVzLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuOApEeFAybUFTZUI5MnA3cXZYblloOXRwUWtGU2pXTXQ4dU5aTG9qUDhmaTNQZkl1Ry9wMWt5YWJaR0dKa2RtaXRGdjBHSnlUbyt2TmFpWjJFOUM1emZEQT09Cg=="
+    },
+    "linux-x86_64-deb": {
+      "url": "https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_amd64.deb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTVh6a1lqS1BzMEl6cmc4Y0NKODFUT2ZrNHloWC91QmYzdHI3Y3l2cnluUFpmVHBldktIK0RnZUx1anI5cDBSOGZVOFVHRnlsaEdtYU9qZyttZ1JEVEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTEwOTU4CWZpbGU6U3R5bHVzXzEuMC4wX2FtZDY0LmRlYgphYWdrQzNDd044QTdhOU0zbzFGRmF6Ly9iRE5VSGc0UEZLcmo0WWhpZVdxWHNvVEVHa253c2dwajZob2ZIaHc0Rm9tWWdLTzdwTi9TKy9hYWVzdUVBZz09Cg=="
+    },
+    "linux-x86_64-rpm": {
+      "url": "https://github.com/visioncortex/stylus/releases/download/1.0.0/Stylus_1.0.0_x86_64.rpm",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUENOK1VhM1NxTVhIOVl3ZDB6MHJOL0VyYjdKNDB0MWR4alpiNW92WjdlR282MlRheTJwaFVvS2lDNzNiTGRVcVZRa2ZYTlpNRVk4U0xMSHZyMkFERzF0b3Z2QVJldWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTEwOTU4CWZpbGU6U3R5bHVzXzEuMC4wX3g4Nl82NC5ycG0KM0ljdFJwL3JsNi9oRm95LzZKbmxCcW5BRmVpalovT0NFVDZsNHBRclZOVU4zQTk1QUM3MkY3cndYbDY0VmxMT1daT21rZ2xVbDkwYU9xSGJZeEQxQmc9PQo="
     }
   },
   "commits": {
@@ -15,5 +23,5 @@
     "vtracer-app": "34054fc80fe32369d80b1e0266218d15e83ed355",
     "vtracer-licensing": "f8471f5e5f4c21723421a5e3b6ece8e0f7b947ba"
   },
-  "pub_date": "2026-12-24T11:15:19.477Z"
+  "pub_date": "2026-12-24T11:15:59.136Z"
 }
