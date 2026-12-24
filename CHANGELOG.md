@@ -1,5 +1,50 @@
 # Stylus changelog
 
+## 1.0.8 — Linux clipboard colour (2026-12-24)
+
+- Photos copied from Firefox on Linux now keep their colour when pasted onto the canvas or imported as a new project.
+- The toolbar now hides **Artboard definitions** in documents that don’t support artboards.
+
+## 1.0.7 — Selecting overlapping images (2026-12-23)
+
+- Click the visible part of a cropped image to select it. Click through transparent pixels to select the artwork underneath.
+- Stylus now checks for updates on every launch and once an hour while it’s running.
+- Agents now have links to the official XSVG documentation and compiler reference for questions about the format.
+
+## 1.0.6 — PDF text and local generation on macOS (2026-12-23)
+
+- A PDF heading that changes style partway through a line can now import as one editable text object, with the spacing between words preserved.
+- Fixed a version check that prevented the local image-generation runtime from installing on macOS 15.
+
+## 1.0.5 — VTracer handoff and agent annotations (2026-12-23)
+
+- Choose **Open in Stylus** in VTracer to open a trace as a new editable project.
+- Mark several regions on a vector canvas or raster asset in one agent message. Click a region in the conversation to see it on the canvas again.
+- Add a table from **Insert → Table**, or use **Swap fill and stroke** in the command palette.
+- Pasted JPEGs keep their original bytes when available. Stylus stores pasted PNGs and raster edits as lossless WebP when that saves space.
+- PDF imports keep lines with custom letter spacing in their paragraphs and preserve image masks used in effects such as drop shadows.
+- Line-art tracing now reports progress through processing, decoding, and optimisation. Stylus also lets you know when a new VTracer engine is available.
+
+## 1.0.4 — In-app updates (2026-12-21)
+
+- An update card lets you read what’s new, follow the download, and restart when you’re ready. Stylus saves your workspace before installing the update.
+- PDF imports better preserve paragraph structure, gaps made with repeated spaces, and the proportions of script lettering when a font needs a substitute.
+
+## 1.0.3 — Large-photo export (2026-12-21)
+
+- Fixed an export failure on artboards containing large, full-resolution photos.
+- The export window stays out of sight on Windows and Linux.
+
+## 1.0.2 — Raster brush and chat docking (2026-12-21)
+
+- Fixed a Windows issue that prevented brush strokes from being applied to raster assets.
+- Agent chat opens beside the thread list on the left by default and remembers your choice if you dock it on the right.
+
+## 1.0.1 — Desktop menus (2026-12-20)
+
+- Fixed missed clicks in the compact desktop menu. You can open a menu and choose a command on the first click.
+- About and the updater now show the same release version. The build number is listed separately in About.
+
 ## 1.0.0 — Initial release (2026-12-20)
 
 Stylus brings vector drawing, page layout, and an agent conversation into one desktop editor. You can ask for six colour studies, place them side by side, and take the strongest one into a finished poster in the same project.
