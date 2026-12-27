@@ -1,5 +1,11 @@
 # Stylus changelog
 
+## 1.0.10 — Side-by-side editing (2026-12-27)
+
+- Keep a reference open beside your artwork, or edit an asset alongside the project that uses it. With two tabs open, right-click a tab and choose **Split side by side**, or drag it onto either half of the canvas.
+- On Linux, pinching the trackpad now zooms the artwork and keeps the interface at its current size.
+- Updated VTracer to 1.1.0. The Stylus knowledge base is available from **Help → Knowledge base**.
+
 ## 1.0.9 — Installed fonts and chat previews (2026-12-24)
 
 - Choose **System** in the font picker to search fonts installed on your computer. **Format → Convert to path** works too.
