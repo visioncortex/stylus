@@ -1,5 +1,11 @@
 # Stylus changelog
 
+## 1.0.11 — AI photo upscale and compact export (2026-12-30)
+
+- Open a raster asset and choose **AI upscale** to enlarge it 2× or 4× with local FLUX.2 Klein. Stylus matches the photo’s colour and tone and uses the original to guide fine detail. You can also remove noise or film grain. The result is saved as a new asset version.
+- Choose **Compact export** when exporting XSVG to shrink embedded images to their largest placement and preserve transparency. The full-resolution originals stay in your project.
+- Set **DPI scale** when exporting PNG, WebP or JPEG. Use 200% for twice the artboard’s pixel dimensions or 50% for half.
+
 ## 1.0.10 — Side-by-side editing (2026-12-27)
 
 - Keep a reference open beside your artwork, or edit an asset alongside the project that uses it. With two tabs open, right-click a tab and choose **Split side by side**, or drag it onto either half of the canvas.
