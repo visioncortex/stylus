@@ -1,5 +1,11 @@
 # Stylus changelog
 
+## 1.0.12 — Pixel selections and object opacity (2027-01-01)
+
+- In a raster asset, drag a rectangle with **Pixel select**, then right-click. Choose **Copy** to copy the selected pixels with transparency, or **Make new asset** to save the selection as a separate raster asset in the same project.
+- Adjust opacity for one or more selected objects under **Effects → Adjustments → Opacity**. Drag the slider to preview the change live, or enter an exact percentage.
+- VTracer: better handling of GPT Image generated transparent PNGs
+
 ## 1.0.11 — AI photo upscale and compact export (2026-12-30)
 
 - Open a raster asset and choose **AI upscale** to enlarge it 2× or 4× with local FLUX.2 Klein. Stylus matches the photo’s colour and tone and uses the original to guide fine detail. You can also remove noise or film grain. The result is saved as a new asset version.
